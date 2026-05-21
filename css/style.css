@@ -1,4 +1,9 @@
-/* CSS RESET */
+@font-face {
+    font-family: 'montserrat';
+    src: url('../fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+    font-style: normal;
+    font-display: swap;
+}
 
 :root{
     --background-primary-color: #ffffff;
@@ -11,8 +16,13 @@
     --text-primary-color: #222222;
     --text-secondary-color: #ffffff;
 
+    --title-weight: 700;
+    --text-weight: 400;
+    --menu-text-weight: 500;
 }
 
+
+/* CSS RESET */
 body, img, h1, p, fieldset, legend, input, select, textarea, button {
     margin: 0;
     padding: 0;
