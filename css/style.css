@@ -29,4 +29,18 @@ body, img, h1, p, fieldset, legend, input, select, textarea, button {
     box-sizing: border-box;
 }
 
+h1 {
+    color: var(--button-primary-color);
+
+}
+
+section {
+    background-color: blue;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px;
+    width: 800px;
+    height: 1200px;
+}
+
 
